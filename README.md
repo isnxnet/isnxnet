@@ -12,6 +12,7 @@
 </a>
 
 <br/><br/>
+    
 
 ## Languages & Tools
 
@@ -28,10 +29,6 @@
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=isnxnet&theme=transparent&hide_border=true" width="65%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=isnxnet&theme=github-compact&hide_border=true&area=true" width="95%"/>
 
 <br/>
 
