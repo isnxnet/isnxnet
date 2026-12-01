@@ -10,7 +10,7 @@
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1800&color=A0C4E2&center=true&vCenter=true&repeat=false&width=600&height=25&lines=Computer+Engineering+%40+UBC" alt="Computer Engineering @ UBC"/>
 
-₊˚⊹ ────── ୨ৎ ────── ⊹˚₊
+₊˚⊹ ────── ₍^. .^₎⟆ ────── ⊹˚₊
 
 <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=100&color=C6DBF0&center=true&vCenter=true&repeat=false&width=800&height=30&lines=Hi%2C+I%27m+Kevin%2C+a+Computer+Engineering+student+at+UBC." alt="Hi, I'm Kevin, a Computer Engineering student at UBC."/>
 <br/>
@@ -23,8 +23,6 @@
 <p align="center">
 <img src="./profile-layout.png" width="96%" alt="Currently working on LensLab (photography and imaging tools), an untitled pixel-art action roguelike, and an academic paper exploration tool. My toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA and VS Code."/>
 </p>
-
-<h3 align="center">୨ৎ GitHub activity</h3>
 
 <p align="center">
 <img src="https://github-stats-extended.vercel.app/api?username=isnxnet&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github&text_color=C6DBF0&icon_color=85C7DE&ring_color=A0C4E2&title_color=AED1E6" width="48%" alt="GitHub stats"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&layout=compact&hide_border=true&theme=transparent&title_color=85C7DE&text_color=C6DBF0" width="40%" alt="Most used languages"/>
