@@ -4,9 +4,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=150&section=header&text=Kevin%20Wu&fontSize=55&fontColor=CE87A4&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,100:FFFFFF&height=150&section=header&text=Kevin%20Wu&fontSize=55&fontColor=CE87A4&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=40&duration=2000&pause=2000&color=F5B8D0&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hello+World!" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=40&duration=2000&pause=2000&color=F5B8D0&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hello+World!"/>
 
 <br/>
 
@@ -26,34 +26,21 @@
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+<br/>
 
-<h3>୨ৎ Currently working on...</h3>
+<p align="center">
+<img src="./profile-section-headings.svg" width="94%" alt="Currently working on... | My toolkit"/>
+</p>
 
-<ul>
-<li><b>LensLab</b> · Photography & imaging tools.</li>
-<li><b>Untitled game</b> · A pixel-art side-scrolling action roguelike.</li>
-<li><b>Untitled project</b> · A tool for exploring academic papers.</li>
-</ul>
+<p align="center">
+<img src="./profile-projects.svg" width="48%" alt="Current projects"/><img src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,matlab,unity,aseprite,git,github,idea,vscode&theme=dark&perline=6" width="44%" alt="Languages and tools"/>
+</p>
 
-</td>
-<td width="45%" valign="top" align="center">
+<h3 align="center">୨ৎ GitHub activity</h3>
 
-<h3>୨ৎ My toolkit</h3>
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,matlab,unity,aseprite,git,github,idea,vscode&theme=dark&perline=6" width="90%"/>
-
-</td>
-</tr>
-</table>
-
-### ୨ৎ GitHub activity
-
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isnxnet&theme=github_dark" width="46%"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=isnxnet&theme=github_dark" width="46%"/>
-</div>
+<p align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=isnxnet&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github" width="48%"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&layout=compact&hide_border=true&theme=transparent" width="40%"/>
+</p>
 
 <div align="center">
 
@@ -65,6 +52,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=isnxnet&style=flat-square&color=dba4b8&label=visitors"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=60&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,100:FFFFFF&height=60&section=footer" width="100%"/>
 
 </div>
