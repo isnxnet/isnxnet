@@ -20,24 +20,11 @@
 
 </div>
 
-<p align="right">
-  <strong>୨ৎ My toolkit</strong>
+<p align="center">
+<img src="./profile-layout.png" width="96%" alt="Currently working on LensLab (photography and imaging tools), an untitled pixel-art action roguelike, and an academic paper exploration tool. My toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA and VS Code."/>
 </p>
 
-<img align="right" width="38%"
-src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,matlab,unity,aseprite,git,github,idea,vscode&theme=dark&perline=6"/>
-
-<h3>୨ৎ Currently working on...</h3>
-
-<ul>
-  <li><b>LensLab</b> · Photography & imaging tools.</li>
-  <li><b>Untitled game</b> · A pixel-art action roguelike.</li>
-  <li><b>Untitled project</b> · Academic paper exploration.</li>
-</ul>
-
-<br clear="all"/>
-
-</p>
+<h3 align="center">୨ৎ GitHub activity</h3>
 
 <p align="center">
 <img src="https://github-stats-extended.vercel.app/api?username=isnxnet&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github&text_color=C6DBF0&icon_color=85C7DE&ring_color=A0C4E2&title_color=AED1E6" width="48%" alt="GitHub stats"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&layout=compact&hide_border=true&theme=transparent&title_color=85C7DE&text_color=C6DBF0" width="40%" alt="Most used languages"/>
@@ -45,7 +32,7 @@ src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,matlab,u
 
 <div align="center">
 
-₊˚⊹ ────── ♡ ────── ⊹˚₊
+₊˚⊹ ────── ฅᨐฅ ────── ⊹˚₊
 
 <sub>Thanks for stopping by! (˶ᵔ ᵕ ᵔ˶)</sub>
 
