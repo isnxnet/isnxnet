@@ -20,8 +20,23 @@
 
 </div>
 
-<p align="center">
-<img src="./profile-layout.png" width="96%" alt="Currently working on LensLab (photography and imaging tools), an untitled pixel-art action roguelike, and an academic paper exploration tool. My toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA and VS Code."/>
+<p align="right">
+  <strong>୨ৎ My toolkit</strong>
+</p>
+
+<img align="right" width="38%"
+src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,matlab,unity,aseprite,git,github,idea,vscode&theme=dark&perline=6"/>
+
+<h3>୨ৎ Currently working on...</h3>
+
+<ul>
+  <li><b>LensLab</b> · Photography & imaging tools.</li>
+  <li><b>Untitled game</b> · A pixel-art action roguelike.</li>
+  <li><b>Untitled project</b> · Academic paper exploration.</li>
+</ul>
+
+<br clear="all"/>
+
 </p>
 
 <p align="center">
