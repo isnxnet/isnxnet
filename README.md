@@ -21,7 +21,7 @@
 </div>
 
 <p align="center">
-<img src="./profile-layout.png" width="96%" alt="Currently working on LensLab (photography and imaging tools), an untitled pixel-art action roguelike, and an academic paper exploration tool. My toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA and VS Code."/>
+<img src="./profile-layout-v2.png" width="96%" alt="Currently working on LensLab (photography and imaging tools), an untitled pixel-art action roguelike, and an academic paper exploration tool. My toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA and VS Code."/>
 </p>
 
 <p align="center">
