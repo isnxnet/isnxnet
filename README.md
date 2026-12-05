@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=isnxnet&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github&text_color=C6DBF0&icon_color=85C7DE&ring_color=A0C4E2&title_color=AED1E6" width="48%" alt="GitHub stats"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&layout=compact&hide_border=true&theme=transparent&title_color=85C7DE&text_color=C6DBF0" width="40%" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=isnxnet&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github&text_color=C6DBF0&icon_color=85C7DE&ring_color=A0C4E2&title_color=AED1E6&refresh=20261205" width="48%" alt="GitHub stats"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&layout=compact&hide_border=true&theme=transparent&title_color=85C7DE&text_color=C6DBF0&refresh=20261205" width="40%" alt="Most used languages"/>
 </p>
 
 <div align="center">
