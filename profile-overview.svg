@@ -17,7 +17,7 @@
   <text class="intro" x="40" y="41">Hi, I'm Kevin, a Computer Engineering student at UBC.</text>
   <text class="subline" x="40" y="68">Currently developing projects &amp; games</text>
   <path d="M40 91h880M507 110v129" stroke="var(--rule)"/>
-  <text class="heading" x="40" y="139">Currently working on</text>
+  <text class="heading" x="40" y="139">Projects</text>
   <text class="heading" x="538" y="139">Toolkit</text>
   <circle class="bullet" cx="43" cy="161" r="2.5"/>
   <text x="54" y="167">LightMap</text>

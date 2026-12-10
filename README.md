@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 560px)" srcset="./profile-overview-mobile.svg"/>
-  <img src="./profile-overview.svg" width="100%" alt="Hi, I'm Kevin, a Computer Engineering student at UBC. Currently developing projects &amp; games. Currently working on LightMap, LensLab, PaperWeb, SideNote, an untitled Unity roguelike, and an Ollama Discord chatbot. Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code."/>
+  <img src="./profile-overview.svg" width="100%" alt="Hi, I'm Kevin, a Computer Engineering student at UBC. Currently developing projects &amp; games. Projects: LightMap, LensLab, PaperWeb, SideNote, an untitled Unity roguelike, and an Ollama Discord chatbot. Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code."/>
 </picture>
 
 <p align="center">

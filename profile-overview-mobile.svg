@@ -18,7 +18,7 @@
   <text class="intro" x="30" y="65">student at UBC.</text>
   <text class="subline" x="30" y="94">Currently developing projects &amp; games</text>
   <path d="M30 113h460M30 241h460" stroke="var(--rule)"/>
-  <text class="heading" x="30" y="156">Currently working on</text>
+  <text class="heading" x="30" y="156">Projects</text>
   <text class="heading" x="30" y="275">Toolkit</text>
   <circle class="bullet" cx="33" cy="178" r="2.5"/>
   <text x="44" y="184">LightMap</text>
