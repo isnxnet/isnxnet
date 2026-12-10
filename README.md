@@ -4,30 +4,18 @@
 
 <sub>Hi, I'm Kevin, a Computer Engineering student at UBC.<br/>Currently developing projects &amp; games</sub>
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="50%">Currently working on</th>
-      <th align="left" width="50%">Toolkit</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <sub><a href="https://github.com/loilipopi/LightMap">LightMap</a><br/>
-        <a href="https://github.com/isnxnet/dsh-sidenote">DeepSeek SideNote</a><br/>
-        <a href="https://github.com/isnxnet/LensLab">LensLab</a><br/>
-        <a href="https://github.com/isnxnet/PaperWeb">PaperWeb</a><br/>
-        <a href="https://github.com/isnxnet/codex-sidenote">Codex SideNote</a></sub>
-      </td>
-      <td valign="top">
-        <img src="./toolkit-compact.svg" width="302" alt="Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code"/>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## GitHub activity
+<p>
+  <img align="right" src="./profile-toolkit-panel.svg" width="46%" alt="Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code"/>
+  <strong>Currently working on</strong><br/>
+  LightMap&nbsp;<sup><a href="https://github.com/loilipopi/LightMap" title="LightMap repository">Repo&nbsp;↗</a></sup><br/>
+  LensLab&nbsp;<sup><a href="https://github.com/isnxnet/LensLab" title="LensLab repository">Repo&nbsp;↗</a></sup><br/>
+  PaperWeb&nbsp;<sup><a href="https://github.com/isnxnet/PaperWeb" title="PaperWeb repository">Repo&nbsp;↗</a></sup><br/>
+  DeepSeek SideNote&nbsp;<sup><a href="https://github.com/isnxnet/dsh-sidenote" title="DeepSeek SideNote repository">Repo&nbsp;↗</a></sup><br/>
+  Codex SideNote&nbsp;<sup><a href="https://github.com/isnxnet/codex-sidenote" title="Codex SideNote repository">Repo&nbsp;↗</a></sup><br/>
+  Untitled Unity roguelike&nbsp;<sup><a href="https://github.com/isnxnet/AshBound" title="Untitled Unity roguelike repository">Repo&nbsp;↗</a></sup><br/>
+  Fufu<br/>
+  Ollama Discord chatbot
+</p>
 
 <p align="center">
 <picture>
