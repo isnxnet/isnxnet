@@ -2,19 +2,16 @@
   <img src="./profile-banner.svg" alt="Kevin Wu. Computer Engineering at UBC. Sensing, electronics, and creative software." width="100%"/>
 </a>
 
-<sub>Hi, I'm Kevin, a Computer Engineering student at UBC.<br/>Currently developing projects &amp; games</sub>
+<picture>
+  <source media="(max-width: 560px)" srcset="./profile-overview-mobile.svg"/>
+  <img src="./profile-overview.svg" width="100%" alt="Hi, I'm Kevin, a Computer Engineering student at UBC. Currently developing projects &amp; games. Currently working on LightMap, LensLab, PaperWeb, SideNote, an untitled Unity roguelike, and an Ollama Discord chatbot. Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code."/>
+</picture>
 
-<p>
-  <img align="right" src="./profile-toolkit-panel.svg" width="46%" alt="Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code"/>
-  <strong>Currently working on</strong><br/>
-  LightMap&nbsp;<sup><a href="https://github.com/loilipopi/LightMap" title="LightMap repository">Repo&nbsp;↗</a></sup><br/>
-  LensLab&nbsp;<sup><a href="https://github.com/isnxnet/LensLab" title="LensLab repository">Repo&nbsp;↗</a></sup><br/>
-  PaperWeb&nbsp;<sup><a href="https://github.com/isnxnet/PaperWeb" title="PaperWeb repository">Repo&nbsp;↗</a></sup><br/>
-  DeepSeek SideNote&nbsp;<sup><a href="https://github.com/isnxnet/dsh-sidenote" title="DeepSeek SideNote repository">Repo&nbsp;↗</a></sup><br/>
-  Codex SideNote&nbsp;<sup><a href="https://github.com/isnxnet/codex-sidenote" title="Codex SideNote repository">Repo&nbsp;↗</a></sup><br/>
-  Untitled Unity roguelike&nbsp;<sup><a href="https://github.com/isnxnet/AshBound" title="Untitled Unity roguelike repository">Repo&nbsp;↗</a></sup><br/>
-  Fufu<br/>
-  Ollama Discord chatbot
+<p align="center">
+  <sub><a href="https://github.com/loilipopi/LightMap">LightMap&nbsp;↗</a> ·
+  <a href="https://github.com/isnxnet/LensLab">LensLab&nbsp;↗</a> ·
+  <a href="https://github.com/isnxnet/PaperWeb">PaperWeb&nbsp;↗</a> ·
+  SideNote&nbsp;<a href="https://github.com/isnxnet/codex-sidenote">Codex&nbsp;↗</a>&nbsp;/&nbsp;<a href="https://github.com/isnxnet/dsh-sidenote">DSH&nbsp;↗</a></sub>
 </p>
 
 <p align="center">
