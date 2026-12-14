@@ -48,8 +48,4 @@
   </picture>
 </a></p>
 
-<p align="center">
-  <a href="https://isnxnet.github.io/#research">Research</a> &nbsp;·&nbsp;
-  <a href="https://isnxnet.github.io/kevin-wu-resume.pdf">Résumé</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/xuan-wu-a29697376/">LinkedIn</a>
-</p>
+
