@@ -11,32 +11,32 @@
 
 <p>
   <a href="https://github.com/loilipopi/LightMap"><img align="right" width="84" src="./art/lightmap.svg" alt="LightMap"></a>
-  <strong><a href="https://github.com/loilipopi/LightMap">LightMap ↗</a></strong> · <em>Python</em><br>
-  A team-built overlay that turns game audio into colour cues on Windows.
+  <strong><a href="https://github.com/loilipopi/LightMap">LightMap</a></strong> · <em>Python</em><br>
+  A Windows overlay that turns game audio into colour cues for deaf and hard-of-hearing players.
 </p>
 
 <p>
   <a href="https://github.com/isnxnet/LensLab"><img align="right" width="84" src="./art/lenslab.svg" alt="LensLab"></a>
-  <strong><a href="https://github.com/isnxnet/LensLab">LensLab ↗</a></strong> · <em>On hold</em><br>
+  <strong><a href="https://github.com/isnxnet/LensLab">LensLab</a></strong> · <em>On hold</em><br>
   Compare sharpness, exposure and noise across up to four photos.
 </p>
 
 <p>
   <a href="https://github.com/isnxnet/PaperWeb"><img align="right" width="84" src="./art/paperweb.svg" alt="PaperWeb"></a>
-  <strong><a href="https://github.com/isnxnet/PaperWeb">PaperWeb ↗</a></strong> · <em>Python</em><br>
-  An offline library for annotating PDFs and tracing citations.
+  <strong><a href="https://github.com/isnxnet/PaperWeb">PaperWeb</a></strong> · <em>Python</em><br>
+  An offline research library for annotating PDFs, tracing citations and comparing findings.
 </p>
 
 <p>
   <a href="https://github.com/isnxnet/codex-sidenote"><img align="right" width="84" src="./art/sidenote.svg" alt="SideNote"></a>
-  <strong><a href="https://github.com/isnxnet/codex-sidenote">SideNote ↗</a></strong> · <em>TypeScript</em><br>
+  <strong><a href="https://github.com/isnxnet/codex-sidenote">SideNote</a></strong> · <em>TypeScript</em><br>
   Local notes and tasks for <a href="https://github.com/isnxnet/codex-sidenote">Codex</a> and <a href="https://github.com/isnxnet/dsh-sidenote">DeepSeek Harness</a>.
 </p>
 
 <p>
   <a href="https://isnxnet.github.io/projects/untitled-roguelike/"><img align="right" width="84" src="./art/roguelike.svg" alt="Unity Roguelike"></a>
-  <strong><a href="https://isnxnet.github.io/projects/untitled-roguelike/">Unity Roguelike ↗</a></strong> · <em>C#</em><br>
-  A 2D prototype with five dungeon levels and replayable seeds.
+  <strong><a href="https://isnxnet.github.io/projects/untitled-roguelike/">Unity Roguelike</a></strong> · <em>C#</em><br>
+  A 2D action prototype with five branching dungeon levels and replayable seeds.
 </p>
 
 <p><a href="https://isnxnet.github.io/#skills">
