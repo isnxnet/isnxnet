@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 54">
   <title>LensLab iris</title>
   <style>@media(prefers-color-scheme:dark){.paper{fill:#444a60}.guide{stroke:#c1c5df}}</style>
-  <rect class="paper" width="92" height="54" rx="2" fill="#c9d3c6"/>
-  <path class="guide" d="M7 13V7h7m64 0h7v6M7 41v6h7m64 0h7v-6M4 27h14m56 0h14" fill="none" stroke="#496059" stroke-width=".8"/>
+  <rect class="paper" width="92" height="54" rx="2" fill="#cbd0df"/>
+  <path class="guide" d="M7 13V7h7m64 0h7v6M7 41v6h7m64 0h7v-6M4 27h14m56 0h14" fill="none" stroke="#525d76" stroke-width=".8"/>
   <g transform="translate(46,27)">
     <circle r="22" fill="#273439"/><circle r="19.5" stroke="#e7e4ce" stroke-width=".7" fill="#344b54"/>
     <g stroke="#f8efdd" stroke-width=".75">
