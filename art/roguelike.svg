@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 54" shape-rendering="crispEdges">
+  <title>Roguelike dungeon route</title>
+  <rect width="92" height="54" rx="2" fill="#252a39"/>
+  <path stroke="#929cb9" stroke-width="2" fill="none" d="M13 33V18h16v10h17V13h21m-21 15v12h16V30h16M29 28v12"/>
+  <g fill="#ccd0e8"><path d="M9 14h8v8H9zm16 0h8v8h-8zm0 22h8v8h-8zm17-27h8v8h-8zm0 27h8v8h-8zm16-10h8v8h-8zm0 10h8v8h-8z"/></g>
+  <path fill="#ffad8b" d="M9 29h8v8H9zm32-6h10v10H41zm22-14h8v8h-8zm11 17h8v8h-8z"/>
+  <path fill="#272935" d="M44 26h4v4h-4zm32 2h4v4h-4z"/>
+</svg>

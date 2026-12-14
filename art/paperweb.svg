@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 54">
+  <title>PaperWeb citation graph</title>
+  <style>@media(prefers-color-scheme:dark){.paper{fill:#574642}.edges{stroke:#d0bea6}.nodes{fill:#f8f6ee}.ref{fill:#ffad8b}}</style>
+  <rect class="paper" width="92" height="54" rx="2" fill="#e6d3be"/>
+  <path class="edges" d="m7 21 14-9 9 17-9 11-14-19 23 8 15-16 7 16 13-11 17 7-10 16-20-12-7 15-15-15 22 0m-31-17 24 1 20 5 9-11m-9 11 7 23m-27 3-24-4" fill="none" stroke="#72665b" stroke-width=".85"/>
+  <g class="nodes" fill="#273b43">
+    <circle cx="7" cy="21" r="2"/><circle cx="21" cy="12" r="3"/><circle cx="30" cy="29" r="4"/>
+    <circle cx="21" cy="40" r="2"/><circle cx="45" cy="13" r="3"/><circle cx="45" cy="44" r="2"/>
+    <circle cx="65" cy="18" r="3"/><circle cx="74" cy="7" r="2"/><circle cx="82" cy="25" r="2.5"/><circle cx="72" cy="41" r="3"/>
+  </g>
+  <g class="ref" fill="#bd4a29"><circle cx="52" cy="29" r="5"/><circle cx="52" cy="29" r="8" fill="none" stroke="currentColor" stroke-width=".6" opacity=".55"/></g>
+</svg>

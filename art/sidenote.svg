@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 54">
+  <title>SideNote project notebook</title>
+  <style>@media(prefers-color-scheme:dark){.paper{fill:#3e4055}}</style>
+  <rect class="paper" width="92" height="54" rx="2" fill="#d5d4db"/>
+  <g transform="translate(27 7)" stroke-linecap="round">
+    <rect width="32" height="39" rx="2" fill="#65443c"/>
+    <path d="M3 0h25q3 0 3 3v32q0 2-3 2H3Z" fill="#e3aa75"/>
+    <path d="M4 0h23q2 0 2 2v31q0 2-2 2H4Z" fill="#f8f6ee"/>
+    <path stroke="#7a6358" d="M9 8h15M9 12h12M9 16h14M16 23h7M16 28h5"/>
+    <path d="M9 22l1 2 3-4m-4 7 1 2 3-4" fill="none" stroke="#bb4e33" stroke-width="1.5"/>
+    <g transform="translate(40 3) rotate(16)">
+      <rect width="4" height="29" rx=".8" fill="#cf5932"/><path d="M0 3h4v2H0ZM0 29h4l-2 5Z" fill="#f1d6ab"/>
+      <path fill="#27363a" d="M1 32h2l-1 3Z"/>
+    </g>
+  </g>
+</svg>

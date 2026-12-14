@@ -1,15 +1,55 @@
-<a href="https://isnxnet.github.io/">
-  <img src="./profile-banner.svg" alt="Kevin Wu. Computer Engineering at UBC. Sensing, electronics, and creative software." width="100%"/>
-</a>
+<p><a href="https://isnxnet.github.io/">
+  <picture>
+    <source media="(max-width: 660px) and (prefers-color-scheme: dark)" srcset="./art/cover-mobile-dark.webp">
+    <source media="(max-width: 660px)" srcset="./art/cover-mobile-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./art/cover-dark.webp">
+    <img src="./art/cover-light.webp" width="100%" alt="Kevin Wu · Computer Engineering at UBC · Vancouver, BC · View portfolio">
+  </picture>
+</a></p>
+
+<h2><img width="250" src="./art/projects.svg" alt="Technical Projects"></h2>
 
 <p>
-<picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#heading"/><img align="top" src="./profile-project-grid.svg#heading" width="100%" alt="Projects"/></picture><br/>
-<a href="https://github.com/loilipopi/LightMap"><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#lightmap"/><img align="top" src="./profile-project-grid.svg#lightmap" width="19.5%" alt="LightMap repository"/></picture></a><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#sidenote"/><img align="top" src="./profile-project-grid.svg#sidenote" width="12.5%" alt="SideNote"/></picture><a href="https://github.com/isnxnet/codex-sidenote"><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#codex"/><img align="top" src="./profile-project-grid.svg#codex" width="8%" alt="Codex SideNote repository"/></picture></a><a href="https://github.com/isnxnet/dsh-sidenote"><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#dsh"/><img align="top" src="./profile-project-grid.svg#dsh" width="8%" alt="DSH SideNote repository"/></picture></a><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#right"/><img align="top" src="./profile-project-grid.svg#right" width="52%" alt=""/></picture><br/>
-<a href="https://github.com/isnxnet/LensLab"><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#lenslab"/><img align="top" src="./profile-project-grid.svg#lenslab" width="19.5%" alt="LensLab repository"/></picture></a><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#unity"/><img align="top" src="./profile-project-grid.svg#unity" width="80.5%" alt="Untitled Unity roguelike"/></picture><br/>
-<a href="https://github.com/isnxnet/PaperWeb"><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#paperweb"/><img align="top" src="./profile-project-grid.svg#paperweb" width="19.5%" alt="PaperWeb repository"/></picture></a><picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#ollama"/><img align="top" src="./profile-project-grid.svg#ollama" width="80.5%" alt="Ollama Discord chatbot"/></picture><br/>
-<picture><source media="(max-width: 640px)" srcset="./profile-project-grid-mobile.svg#footer"/><img align="top" src="./profile-project-grid.svg#footer" width="100%" alt="Toolkit: Python, Java, C, C++, C#, MATLAB, Unity, Aseprite, Git, GitHub, IntelliJ IDEA, and VS Code."/></picture>
+  <a href="https://github.com/loilipopi/LightMap"><img align="right" width="84" src="./art/lightmap.svg" alt="LightMap"></a>
+  <strong><a href="https://github.com/loilipopi/LightMap">LightMap ↗</a></strong> · <em>Python</em><br>
+  A team-built overlay that turns game audio into colour cues on Windows.
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=isnxnet&amp;card_width=400&amp;line_height=25&amp;disable_animations=true&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=152434&amp;text_color=F3EDE3&amp;icon_color=FFDCCD&amp;ring_color=94B4C1"/><img src="https://github-stats-extended.vercel.app/api?username=isnxnet&amp;card_width=400&amp;line_height=25&amp;disable_animations=true&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=F3EDE3&amp;text_color=213448&amp;icon_color=39576D&amp;ring_color=547792" width="50%" alt="GitHub activity stats"/></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&amp;card_width=400&amp;langs_count=6&amp;disable_animations=true&amp;layout=compact&amp;hide_border=true&amp;bg_color=152434&amp;title_color=FFDCCD&amp;text_color=F3EDE3"/><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isnxnet&amp;card_width=400&amp;langs_count=6&amp;disable_animations=true&amp;layout=compact&amp;hide_border=true&amp;bg_color=F3EDE3&amp;title_color=213448&amp;text_color=213448" width="50%" alt="Most used languages"/></picture></p>
+<p>
+  <a href="https://github.com/isnxnet/LensLab"><img align="right" width="84" src="./art/lenslab.svg" alt="LensLab"></a>
+  <strong><a href="https://github.com/isnxnet/LensLab">LensLab ↗</a></strong> · <em>On hold</em><br>
+  Compare sharpness, exposure and noise across up to four photos.
+</p>
 
-<sub>Thanks for stopping by! (˶ᵔ ᵕ ᵔ˶)</sub>
+<p>
+  <a href="https://github.com/isnxnet/PaperWeb"><img align="right" width="84" src="./art/paperweb.svg" alt="PaperWeb"></a>
+  <strong><a href="https://github.com/isnxnet/PaperWeb">PaperWeb ↗</a></strong> · <em>Python</em><br>
+  An offline library for annotating PDFs and tracing citations.
+</p>
+
+<p>
+  <a href="https://github.com/isnxnet/codex-sidenote"><img align="right" width="84" src="./art/sidenote.svg" alt="SideNote"></a>
+  <strong><a href="https://github.com/isnxnet/codex-sidenote">SideNote ↗</a></strong> · <em>TypeScript</em><br>
+  Local notes and tasks for <a href="https://github.com/isnxnet/codex-sidenote">Codex</a> and <a href="https://github.com/isnxnet/dsh-sidenote">DeepSeek Harness</a>.
+</p>
+
+<p>
+  <a href="https://isnxnet.github.io/projects/untitled-roguelike/"><img align="right" width="84" src="./art/roguelike.svg" alt="Unity Roguelike"></a>
+  <strong><a href="https://isnxnet.github.io/projects/untitled-roguelike/">Unity Roguelike ↗</a></strong> · <em>C#</em><br>
+  A 2D prototype with five dungeon levels and replayable seeds.
+</p>
+
+<p><a href="https://isnxnet.github.io/#skills">
+  <picture>
+    <source media="(max-width: 660px) and (prefers-color-scheme: dark)" srcset="./art/tools-mobile-dark.webp">
+    <source media="(max-width: 660px)" srcset="./art/tools-mobile-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./art/tools-dark.webp">
+    <img src="./art/tools-light.webp" width="100%" alt="Technical skills · Python, TypeScript, Java, C, C++, C#, RISC-V assembly, SystemVerilog, FPGAs, Quartus Prime, QuestaSim, OpenCV, PySide6, Unity, Fusion 360 and Aseprite">
+  </picture>
+</a></p>
+
+<p align="center">
+  <a href="https://isnxnet.github.io/#research">Research</a> &nbsp;·&nbsp;
+  <a href="https://isnxnet.github.io/kevin-wu-resume.pdf">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/xuan-wu-a29697376/">LinkedIn</a>
+</p>

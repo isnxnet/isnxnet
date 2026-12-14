@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 54">
+  <title>LightMap spectrum</title>
+  <defs>
+    <linearGradient id="bins"><stop stop-color="#fa8a72"/><stop offset=".25" stop-color="#ffdb8d"/><stop offset=".5" stop-color="#92d6af"/><stop offset=".75" stop-color="#8ebbee"/><stop offset="1" stop-color="#d8a7df"/></linearGradient>
+    <pattern id="ticks" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10V0H10" fill="none" stroke="#404558" stroke-width=".7"/></pattern>
+  </defs>
+  <rect width="92" height="54" rx="2" fill="#212432"/>
+  <path fill="url(#ticks)" d="M0 0h92v54H0z"/>
+  <path stroke="url(#bins)" stroke-width="1.9" d="M7 43v-2m3 2v-5m3 5v-9m3 9V24m3 19V19m3 24V28m3 15V34m3 9V30m3 13V21m3 22V27m3 16V20m3 23V14m3 29V9m3 34V17m3 26V25m3 18V21m3 22V28m3 15V33m3 10V27m3 16V22m3 21V18m3 25V29m3 14V36m3 7V33m3 10V38m3 5V37m3 6V40"/>
+  <path d="M7 46h78" stroke="#b8b8c5" stroke-width=".5"/>
+</svg>
